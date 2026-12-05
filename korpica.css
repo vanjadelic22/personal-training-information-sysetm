@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+
+/* Naslov korpe */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 6px 8px;          /* smanji razmak unutar ćelija */
+    text-align: center;        /* opcionalno, da sve stoji uredno */
+    word-wrap: break-word;     /* prelom dugih imena u novi red */
+}
+
+
+/* Forma odabira tipa kupovine */
+form select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 250px;
+    margin-bottom: 10px;
+}
+
+/* Dugmad */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffcc00;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #e6b800;
+}
+
+/* Tabela korpe */
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    background-color: #fff;
+}
+
+/* Tabela: glava */
+th {
+    background-color: #ffcc00;
+    color: #000;
+    text-align: left;
+    
+    font-weight: bold;
+}
+
+/* Tabela: redovi */
+td {
+   
+    border-bottom: 1px solid #eee;
+}
+
+/* Zadnji red nema donju granicu */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Uspešna kupovina poruka */
+.success {
+    text-align: center;
+    font-weight: bold;
+    color: green;
+    margin-top: 20px;
+}
+
+/* Separator */
+hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin: 30px 0;
+}
+
+/* Responsive za manje ekrane */
+@media (max-width: 600px) {
+    table, th, td {
+        font-size: 0.9rem;
+    }
+
+    form select {
+        width: 100%;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Centriranje korpe */
+
+
+}
+
+/* Centriranje korpe */
+.korpa-wrapper {
+    max-width: 500px;       /* širina forme/tabele */
+    margin: 50px auto;      /* centriranje horizontalno i razmak odozgo */
+    padding: 20px;          /* unutrašnji razmak */
+    background-color: #fff; /* bela pozadina */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Centriranje elemenata unutar forme */
+.korpa-wrapper form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;            /* razmak između polja */
+    align-items: center;  /* centriranje select, label, dugmad */
+}
+
+.korpa-wrapper label, 
+.korpa-wrapper select, 
+.korpa-wrapper button {
+    width: 100%;           /* polja zauzimaju punu širinu wrapper-a */
+    max-width: 400px;      /* ograničenje širine */
+}
+
+/* Responsive dodatno */
+@media (max-width: 600px) {
+    table, th, td {
+        font-size: 0.9rem;
+    }
+
+    form select {
+        width: 100%;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,35 @@
+.feedback-kontejner{
+margin: 80px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  width: 50%;
+}
+.feedback-naslov{
+    text-align: center;
+    color: #2563eb;
+}
+.feedback-komentar{
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+    margin-bottom:50px;
+}
+.dugme-feedback:hover{
+    background: #ffd400;
+  color: #000;
+}
+.dugme-feedback{
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    text-align: center;
+    font-size: 15px;
+  background:#2563eb;
+  color: white;
+  text-decoration: none;
+  margin-left: 40%
+
+}
+

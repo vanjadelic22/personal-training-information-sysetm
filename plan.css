@@ -1,0 +1,104 @@
+
+.slika-plana {
+  width: 100%;
+  height: 200px;          
+  object-fit: contain;      
+  border-radius: 15px;
+ 
+
+}
+
+
+
+.dugme-plan {
+  margin-top: auto;
+  width: 100%;
+  background: #ffd400;
+  color: #000;
+  border: none;
+  padding: 12px 0;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.dugme-plan:hover {
+  background: #ffcc00;
+}
+
+
+.ponuda-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  gap: 30px;
+
+  width: fit-content;   /* KLJUČNO */
+  margin: 70px auto 0;  /* KLJUČNO */
+}
+
+            
+.ponuda-kartica {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+
+  display: flex;
+  flex-direction: column;
+}
+ 
+.ponuda-kartica h3 { font-size: 1.3rem;
+   margin-bottom: 10px; }
+
+ .ponuda-kartica p { font-size: 0.95rem; 
+  line-height: 1.6; opacity: 0.85; 
+  margin-bottom: 20px; } 
+
+.oznaka { margin-bottom: 12px; } 
+
+.oznaka strong { display: block; 
+  font-size: 0.85rem; 
+  margin-bottom: 6px; 
+  opacity: 0.8; }
+
+.oznaka span { display: inline-block; 
+  background: #ececec; 
+  padding: 6px 12px; 
+  border-radius: 20px; 
+  font-size: 0.8rem;
+   margin-right: 6px;
+ margin-bottom: 6px; }
+
+ .cena-plana {
+  margin: 15px 0 5px;
+}
+
+.cena-plana .iznos {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.cena-plana .period {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-left: 5px;
+}
+
+.jelovnik-info {
+  font-size: 0.85rem;
+  color: #16a34a;
+  margin-bottom: 15px;
+}
+
+a{text-decoration: none;
+color: white;
+text-align: center;}
+
+.naslov-sekcije {
+  text-align: center;
+  width: 100%;
+    margin: 40px 0 20px}
+

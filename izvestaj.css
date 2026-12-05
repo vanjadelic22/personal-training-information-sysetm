@@ -1,0 +1,58 @@
+
+.izvestaj-kontejner{
+  width: 100%;
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.izvestaj-naslov {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 30px;
+  color: #2563eb;
+}
+
+.izvestaj-forma {
+  display: flex;
+  flex-direction: column;
+}
+
+.izvestaj-forma label {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.izvestaj-forma input,
+.izvestaj-forma textarea {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.izvestaj-forma textarea {
+  resize: vertical;
+}
+
+.izvestaj-forma button {
+  padding:12px;
+  width: 50%;
+  align-self: center;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  background:#2563eb;
+  color: white;
+
+}
+.izvestaj-forma button:hover{
+  background: #ffd400;
+  color: #000;
+}
+
+

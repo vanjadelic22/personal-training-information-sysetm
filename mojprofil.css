@@ -1,0 +1,23 @@
+.card-p{
+  background: #1f1f1f;
+  color: #ddd;
+  flex: 1;                 
+  min-width: 280px;        
+  max-width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.card-p:hover {
+  transform: translateY(-6px);
+} 
+
+.grid-p {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}

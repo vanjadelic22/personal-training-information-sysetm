@@ -1,0 +1,106 @@
+
+.hero-title{
+    color: #2563eb;
+    font-size: 32px;
+
+}
+/* Uvodni tekst */
+ .opis {
+  text-align: center;
+color: black;
+padding:10px;
+max-width: 900px;
+ margin: 0 auto;
+}
+.hero-ishrana{
+    padding: 80px 8%;
+  background: url("zdravo3.jpg") center/cover no-repeat;
+color: #111;
+text-align: center;}
+
+
+/* Kartice – override main.css */
+.ishrana .card {
+  background: #1f1f1f;
+  color: #ddd;
+  flex: 1;                 
+  min-width: 280px;        
+  max-width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.ishrana .card:hover {
+  transform: translateY(-6px);
+} 
+.ishrana-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+
+.ishrana .card h3 {
+  color:  #2563eb;
+  margin-bottom: 20px;
+ 
+}
+
+.ishrana .card p {
+  line-height: 1.6;
+}
+
+/* Highlight tekst */
+.ishrana .highlight {
+  margin-top: 12px;
+  font-weight: bold;
+ color: #2563eb;
+}
+
+
+.btn1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  background:  #2563eb;;
+  color: #111;
+  transition: 0.25s;
+  white-space: nowrap;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+  margin-left: 45%;
+  border: none;
+  outline: none;
+  
+}
+.ishrana-akcije{
+    text-align: center;
+  margin-top: 30px;
+}
+.btn1:hover {
+  background: #1f1f1f;
+  color: #ddd;
+}
+
+.ishrana .card ul li {
+  margin-bottom: 10px;
+  color: #ddd;
+    text-align: center;
+}
+
+.ishrana .card ul {
+  list-style: none;
+   text-align: left;
+  padding-left: 0;
+}
+
+a{text-decoration: none;}
