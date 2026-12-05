@@ -1,19 +1,25 @@
-Personal Training Information System
+Personal training and meal delivery information system
 
-Technologies:
+Overview:
+This project was developed as part of a university coursework assignment. The application supports the management of personal training services and meal delivery plans through a centralized information system.
+
+Features: 
+- User registration and authentication
+- Client management
+- Personal training plan management
+- Meal plan management
+- Payment functionality
+- MySQL database integration 
+
+Technologies used:
 - PHP
 - MySQL
 - HTML
 - CSS
+- XAMPP
 
-Description:
-Web application developed as a university project for managing personal training services.
+Database:
+The system uses a MySQL relational database designed to store user information, training plans and meal plans and payment-related data.
 
-Features:
-- User registration and login
-- Client management
-- Training plan management
-- Database integration with MySQL
-
-Role:
-Developed the application independently from scratch, including database design, backend and frontend implementation.
+Development role:
+The entire application was independently developed from scratch, including database design, backend development, frontend implementation and business process modeling. 
